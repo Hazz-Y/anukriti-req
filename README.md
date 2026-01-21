@@ -2,6 +2,13 @@
 
 **Part of the Anukriti AI Ecosystem for Medical Device Digital Twins**
 
+## 🚀 Live Demo
+**[https://anukriti-req.vercel.app/](https://anukriti-req.vercel.app/)**
+
+*Log in with:*
+- **Email:** `engineer@medical.com`
+- **Password:** `demo123`
+
 ## System Flow
 ```
 AnukritiREQ (Requirements) → AnukritiSIM (Simulation) → Anukriti3D (Digital Twin)
